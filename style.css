@@ -1,0 +1,13 @@
+:root{
+    --primary:#31135E;
+}
+.grad{
+    background-image:linear-gradient(to right,#4776E6,#8E54E9) ;
+    cursor: pointer;
+}
+.bgpurple{
+    background-color: #F6F2FF;
+}
+.bglightpurple{
+    color: #AF52DE;
+}
